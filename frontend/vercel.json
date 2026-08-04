@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://creatorflow-backend.onrender.com/api/$1"
+    },
+    {
+      "source": "/temp/(.*)",
+      "destination": "https://creatorflow-backend.onrender.com/temp/$1"
+    },
+    {
+      "source": "/output/(.*)",
+      "destination": "https://creatorflow-backend.onrender.com/output/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/$1"
+    }
+  ]
+}

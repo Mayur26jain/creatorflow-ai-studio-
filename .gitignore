@@ -1,0 +1,41 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+web_modules/
+.venv/
+env/
+venv/
+ENV/
+
+# Production builds
+dist/
+build/
+
+# Temporary video assets
+backend/temp/
+backend/output/
+*.mp3
+*.mp4
+*.jpg
+*.png
+*.m4a
+
+# Local environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor directories and metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
