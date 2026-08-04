@@ -4,15 +4,15 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://creatorflow-backend.onrender.com/api/$1"
+      "destination": "https://creatorflow-backend-35p7.onrender.com/api/$1"
     },
     {
       "source": "/temp/(.*)",
-      "destination": "https://creatorflow-backend.onrender.com/temp/$1"
+      "destination": "https://creatorflow-backend-35p7.onrender.com/temp/$1"
     },
     {
       "source": "/output/(.*)",
-      "destination": "https://creatorflow-backend.onrender.com/output/$1"
+      "destination": "https://creatorflow-backend-35p7.onrender.com/output/$1"
     },
     {
       "source": "/(.*)",
